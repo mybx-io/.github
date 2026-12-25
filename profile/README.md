@@ -43,7 +43,7 @@ https://mybx.io/mcp
 
 <sub>The board on mybx.io, 24 December 2026. A connected AI shows your board in the chat.</sub>
 
-**Orders and payment.** MyBX Credits are on sale. Some services show a price, and the rest are quoted on request. You pay on the checkout page yourself, or confirm a Credits payment with a code sent to your email. [Terms and refunds](https://mybx.io/terms#refunds)
+**Orders and payment.** Some services show a price, and the rest are quoted on request. You pay on the checkout page yourself, or confirm a Credits payment with a code sent to your email. [Terms and refunds](https://mybx.io/terms#refunds)
 
 ---
 
@@ -81,7 +81,7 @@ https://mybx.io/mcp
 
 <sub>mybx.io 上的展板，2026 年 12 月 24 日。接入后，AI 会在聊天里显示你的展板。</sub>
 
-**下单与付款。** MyBX Credits 已开放购买。部分服务标明价格，其余询价。付款由你本人在付款页完成；用 Credits 付款时，由你用邮件里的验证码确认。[条款与退款](https://mybx.io/zh/terms#refunds)
+**下单与付款。** 部分服务标明价格，其余询价。付款由你本人在付款页完成；用 Credits 付款时，由你用邮件里的验证码确认。[条款与退款](https://mybx.io/zh/terms#refunds)
 
 ---
 
@@ -89,4 +89,4 @@ https://mybx.io/mcp
 **MyBX Order** 表彰通过审核并被他人实际复用的贡献。[查看徽章和参与方式 →](https://github.com/mybx-io/contributor-badges)
 
 [MyBX.io](https://mybx.io/) · [中文官网](https://mybx.io/zh) · [Terms](https://mybx.io/terms) · [Privacy](https://mybx.io/privacy)  
-© 2026 ACN International Pte Ltd.
+© 2026 MyBX.io.
