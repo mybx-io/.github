@@ -33,6 +33,13 @@
 
 ---
 
+<p>
+  <a href="https://mybx.io/media/guide-60s-en-4d0e550b38.mp4">
+    <img src="./guide-60s-en-8b967d2597.webp" width="760" alt="Play the 60-second MyBX guide in English" /><br />
+    <strong>▶ Watch the 60-second guide · 观看一分钟英文指南</strong>
+  </a>
+</p>
+
 <h3>Founding Ecosystem Partners</h3>
 
 <p>
