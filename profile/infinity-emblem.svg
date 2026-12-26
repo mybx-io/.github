@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="16" y1="20" x2="224" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8E2A0"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7218"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06070A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="120" rx="24" fill="#06070A"/>
+  <ellipse cx="120" cy="60" rx="92" ry="44" fill="url(#glow)"/>
+  <path d="M68 34C49 34 36 45.6 36 60C36 74.4 49 86 68 86C91 86 105 60 120 60C135 60 149 34 172 34C191 34 204 45.6 204 60C204 74.4 191 86 172 86C149 86 135 60 120 60C105 60 91 34 68 34Z" stroke="url(#gold)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
